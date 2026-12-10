@@ -1,43 +1,92 @@
-<h1 align="center">hai, I'm rodri 🌸</h1>
-<p align="center">reverse engineer · game systems programmer · C++/C#/Rust</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/focus-game%20internals-ff69b4?style=flat-square" />
-  <img src="https://img.shields.io/badge/engines-UE4%2F5%20%7C%20Unity%20IL2CPP%20%7C%20Source%202%20%7C%20FiveM-9cf?style=flat-square" />
-  <img src="https://img.shields.io/badge/tools-IDA%20%7C%20Ghidra%20%7C%20x64dbg%20%7C%20ReClass.NET%20%7C%20ImGui-blueviolet?style=flat-square" />
-</p>
+<div align="center">
 
-## what I work on
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:9333ea&height=180&section=header&text=rodri&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-- Memory readers, hooks and overlays for native and IL2CPP games
-- FiveM scripts and resources: server/client Lua, NUI menus in HTML/CSS/JS
-- Save-file editors and protocol tools
-- Build-specific tooling: offsets and layouts are always tied to one verified binary, never guessed
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=C084FC&center=true&vCenter=true&width=500&lines=FiveM+Development;Software+%26+Web+Development;Building+something+new..." />
 
-## stack
+<br>
 
-`C++20` `C#` `Rust` `Lua` `Python` `HTML` `CSS` `JavaScript`
-`FiveM / CitizenFX` `D3D11/12` `DXGI` `ImGui`
-`IDA` `Ghidra` `Binary Ninja` `x64dbg` `ReClass.NET` `Il2CppDumper`
+![Portugal](https://img.shields.io/badge/Location-Portugal-9333ea?style=flat-square)
+![Developer](https://img.shields.io/badge/Focus-Development-9333ea?style=flat-square)
 
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=RodrigoEscolaDigital&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoEscolaDigital&layout=compact&theme=radical&hide_border=true" />
-</p>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RodrigoEscolaDigital&theme=radical&hide_border=true" />
-</p>
+## about me
 
-## reach me
+Hey, I'm Rodri, a developer from Portugal with an 
+interest in programming, technology and game development.
 
-<p align="center">
-  <a href="https://github.com/RodrigoEscolaDigital"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+I mainly work with FiveM, custom scripts, server systems,
+web interfaces and personal software projects.
 
-<!--
-HOW TO USE THIS FILE
-1. Create a new repository named exactly RodrigoEscolaDigital/RodrigoEscolaDigital. GitHub
-   detects this special case and shows this README at the top of your profile page automatically.
-2. Commit this file as README.md at the root of that repo.
--->
+Always exploring new technologies and improving my skills.
+
+## what i work on
+
+- FiveM scripts & custom resources
+- Server development & game systems
+- Discord bots & automation
+- Websites & interactive interfaces
+- Desktop applications & game launchers
+- APIs & database systems
+
+## languages & technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=lua,cpp,cs,js,html,css,nodejs,mysql&theme=dark&perline=8"/>
+
+</div>
+
+## tools & platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,discord,cloudflare,windows&theme=dark"/>
+
+<img src="https://cdn.simpleicons.org/fivem/F40552" width="48" height="48" alt="FiveM"/>
+
+<br><br>
+
+![FiveM](https://img.shields.io/badge/FiveM-Development-F40552?style=for-the-badge&logo=fivem&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-Development-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+</div>
+
+## github activity
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=c084fc&line=9333ea&point=ffffff&area=true&hide_border=true"/>
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=9333EA&fire=C084FC&currStreakLabel=C084FC"/>
+
+</div>
+
+## connect
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://discord.com/users/YOUR_DISCORD_ID">
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=9333ea&style=flat-square&label=Profile+Views"/>
+
+<br><br>
+
+<sub>build. learn. repeat.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:9333ea&height=100&section=footer"/>
+
+</div>
