@@ -49,10 +49,6 @@ Always exploring new technologies and improving my skills.
 
 <br><br>
 
-![FiveM](https://img.shields.io/badge/FiveM-Development-F40552?style=for-the-badge&logo=fivem&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord-Development-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
 </div>
 
 ## github activity
