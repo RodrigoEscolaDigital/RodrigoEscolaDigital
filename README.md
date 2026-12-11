@@ -77,7 +77,6 @@ Always exploring new technologies and improving my skills.
 
 <br><br>
 
-<br><br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:9333ea&height=100&section=footer"/>
 
